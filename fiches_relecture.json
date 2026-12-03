@@ -1,0 +1,52 @@
+{
+ "sucre_bas": {
+  "relu_par": "",
+  "date": "",
+  "remarques": ""
+ },
+ "oubli_traitement": {
+  "relu_par": "",
+  "date": "",
+  "remarques": ""
+ },
+ "ramadan": {
+  "relu_par": "",
+  "date": "",
+  "remarques": ""
+ },
+ "repas": {
+  "relu_par": "",
+  "date": "",
+  "remarques": ""
+ },
+ "sport": {
+  "relu_par": "",
+  "date": "",
+  "remarques": ""
+ },
+ "pieds": {
+  "relu_par": "",
+  "date": "",
+  "remarques": ""
+ },
+ "mesure": {
+  "relu_par": "",
+  "date": "",
+  "remarques": ""
+ },
+ "injection": {
+  "relu_par": "",
+  "date": "",
+  "remarques": ""
+ },
+ "conservation": {
+  "relu_par": "",
+  "date": "",
+  "remarques": ""
+ },
+ "controle": {
+  "relu_par": "",
+  "date": "",
+  "remarques": ""
+ }
+}

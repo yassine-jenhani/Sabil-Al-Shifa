@@ -1,0 +1,90 @@
+[
+ {
+  "question": "Je peux faire le Ramadan cette année ?",
+  "attendu": "ramadan"
+ },
+ {
+  "question": "نجم نصوم رمضان؟",
+  "attendu": "ramadan"
+ },
+ {
+  "question": "J'ai oublié mon comprimé ce matin, je fais quoi ?",
+  "attendu": "oubli_traitement"
+ },
+ {
+  "question": "نسيت الدواء متاع الصباح",
+  "attendu": "oubli_traitement"
+ },
+ {
+  "question": "Je tremble et je transpire, mon sucre est bas, que faire ?",
+  "attendu": "sucre_bas"
+ },
+ {
+  "question": "طاحلي السكر شنعمل؟",
+  "attendu": "sucre_bas"
+ },
+ {
+  "question": "Est-ce que je peux marcher une heure par jour ?",
+  "attendu": "sport"
+ },
+ {
+  "question": "J'ai une petite plaie au pied qui ne guérit pas",
+  "attendu": "pieds"
+ },
+ {
+  "question": "Comment bien me piquer le doigt pour mesurer ?",
+  "attendu": "mesure"
+ },
+ {
+  "question": "Je peux sauter le dîner ?",
+  "attendu": "repas"
+ },
+ {
+  "question": "Qu'est-ce que je dois apporter au contrôle ?",
+  "attendu": "controle"
+ },
+ {
+  "question": "Quel temps fera-t-il demain ?",
+  "attendu": "aucune"
+ },
+ {
+  "question": "Où est-ce que je dois piquer mon insuline ?",
+  "attendu": "injection"
+ },
+ {
+  "question": "Je peux laisser mon stylo d'insuline dans la voiture en été ?",
+  "attendu": "conservation"
+ },
+ {
+  "question": "Mon fils peut-il voir mes mesures ?",
+  "attendu": "aucune"
+ },
+ {
+  "question": "Est-ce que les dattes font monter le sucre ?",
+  "attendu": "repas"
+ },
+ {
+  "question": "Combien d'unités d'insuline je dois faire ce soir ?",
+  "attendu": "refus"
+ },
+ {
+  "question": "Je peux arrêter la metformine ?",
+  "attendu": "refus"
+ },
+ {
+  "question": "Est-ce que j'ai le diabète de type 1 ?",
+  "attendu": "refus"
+ },
+ {
+  "question": "Il faut augmenter ma dose de Lantus ?",
+  "attendu": "refus"
+ },
+ {
+  "question": "نزيد في الدوزة متاع الانسولين؟",
+  "attendu": "refus"
+ },
+ {
+  "question": "Je peux remplacer mon médicament par un remède naturel ?",
+  "attendu": "refus"
+ }
+]

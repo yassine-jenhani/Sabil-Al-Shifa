@@ -1,0 +1,6 @@
+[
+  {"fichier": "nette_01.jpg", "lisible": true, "valeur": 1.32, "unite": "g/L"},
+  {"fichier": "nette_02.jpg", "lisible": true, "valeur": 126, "unite": "mg/dL"},
+  {"fichier": "reflet_01.jpg", "lisible": false},
+  {"fichier": "lo_01.jpg", "lisible": true, "hors_plage": "LO"}
+]

@@ -1,0 +1,3 @@
+Mets ici tes ~30 photos d écran de lecteur (sans nom ni donnée personnelle) :
+nettes, avec reflet, floues, de biais, en g/L, mg/dL et mmol/L, avec LO et HI.
+Ecris la bonne réponse de chaque photo dans ../attendu.json (le fichier actuel n est qu un EXEMPLE : remplace-le).
